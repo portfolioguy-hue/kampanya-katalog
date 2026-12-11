@@ -1,10 +1,10 @@
 {
  "algoritma": "Ed25519",
- "anahtar_kimligi": "7def6b8f77e3d42b",
+ "anahtar_kimligi": "178e1700f0edaa7a",
  "bicim": "kampanya-katalog-imza",
  "boyut": 1121419,
- "imza": "n7OpL1MvcYZCXKr/rwD8xIlwvd7YNRma530Hj3593Gzs26k0QKWqYI+fWaDUbMUVsM7PZxJ7Kh7EXD8RXz05DA==",
- "sha256": "bf9ecce40b3aa9c2218aa8c1b62b5ab7da8ac70da2db3a265f2bb783b3b4bdb3",
- "sira": 20261211123527,
+ "imza": "2FWDwCvG2FnQ3fqYbOzs95tlnPgmrhvTJpnvM0o6enjKTJDcFhaXYzIdtencKSSkADJN2KRJ6g09GWgSg+ZVAw==",
+ "sha256": "d86752a263545383307e42d55d70cdf0c14d54c9b83bba8bb5c97c9326a0d26c",
+ "sira": 20261211125357,
  "surum": 1
 }
