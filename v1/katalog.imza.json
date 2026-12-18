@@ -2,9 +2,9 @@
  "algoritma": "Ed25519",
  "anahtar_kimligi": "178e1700f0edaa7a",
  "bicim": "kampanya-katalog-imza",
- "boyut": 5944528,
- "imza": "D85MEDdndx86H5f3s50JmNSPps5dDUJmTEZGlISjbSpmrCvDSHpEqYICntxEQbtE8gTZqlgH9ONrQrPMSKvRDQ==",
- "sha256": "9f53a221ed60593cfac200330c820c4d99f16526b40e1fcbb12870816089d907",
- "sira": 20261218072612,
+ "boyut": 6128430,
+ "imza": "xVdxb/0NF+3nxwAPJElwsgA2/altOKz9BOm89ovEyFY3nrYEQfBPO2faKK5UnV0pb4VGM8zGP9QVkyQKUZSBAA==",
+ "sha256": "6b28eab47512adfd98cec1ee6b53489c7f3405c3f7cefad53f4b281bb43843a9",
+ "sira": 20261218094440,
  "surum": 1
 }
